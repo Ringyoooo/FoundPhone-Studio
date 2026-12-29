@@ -2,8 +2,8 @@
   "scriptVersion": 1,
   "id": "ui-test-phone-v2",
   "title": "以太 · 12月16日",
-  "description": "12月16日清晨，我联系以太。半小时后，以太回复；当我准备回应时，经纪人的来电突然打断了对话。",
-  "revision": 3,
+  "description": "12月16日清晨，我联系以太。半小时后，以太回复；几分钟后连续追问。我准备回复时，经纪人突然来电，可以选择接听或拒接。",
+  "revision": 4,
   "phone": {
     "owner": "我",
     "date": "2026-12-16",
@@ -239,11 +239,23 @@
       "once": true
     },
     {
-      "id": "manager-call",
-      "label": "读完最后一条消息后经纪人来电",
-      "type": "event",
+      "id": "reply-yitai-choice",
+      "label": "读完以太的消息，准备回复",
+      "type": "choice",
       "event": "read",
       "target": "yitai-3",
+      "actions": [],
+      "next": [
+        "reply-yitai"
+      ],
+      "once": true
+    },
+    {
+      "id": "reply-yitai",
+      "label": "回复以太",
+      "type": "event",
+      "event": "choose",
+      "target": "reply-yitai",
       "actions": [
         {
           "type": "call",
@@ -253,7 +265,53 @@
       ],
       "next": [],
       "once": true
+    },
+    {
+      "id": "manager-call-ended",
+      "label": "接听经纪人来电后结束通话",
+      "type": "ending",
+      "event": "callEnded",
+      "target": "manager-call-record",
+      "actions": [],
+      "next": [],
+      "once": true
     }
   ],
-  "tests": []
+  "tests": [
+    {
+      "name": "完整时间线并接听经纪人来电",
+      "steps": [
+        {
+          "advanceMs": 30000
+        },
+        {
+          "advanceMs": 4000
+        },
+        {
+          "advanceMs": 2000
+        },
+        {
+          "event": "read",
+          "target": "yitai-3"
+        },
+        {
+          "choose": "reply-yitai"
+        },
+        {
+          "event": "callAnswered",
+          "target": "manager-call-record"
+        },
+        {
+          "event": "callEnded",
+          "target": "manager-call-record"
+        }
+      ],
+      "ending": "接听经纪人来电后结束通话",
+      "expectUnlocked": [
+        "yitai-1",
+        "yitai-2",
+        "yitai-3"
+      ]
+    }
+  ]
 }
