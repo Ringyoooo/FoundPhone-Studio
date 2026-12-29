@@ -1,22 +1,46 @@
 {
   "scriptVersion": 1,
   "id": "ui-test-phone-v2",
-  "title": "捡手机",
-  "description": "仅用于界面测试，不含剧情",
-  "revision": 2,
+  "title": "以太 · 12月16日",
+  "description": "12月16日清晨，我联系以太。半小时后，以太回复；几分钟后连续追问。我准备回复时，经纪人突然来电，可以选择接听或拒接。",
+  "revision": 4,
   "phone": {
-    "owner": "机主",
-    "date": "2026-10-25",
-    "time": "09:41",
+    "owner": "我",
+    "date": "2026-12-16",
+    "time": "06:20",
     "battery": 94,
     "network": "5G",
-    "wallpaper": "apple-wwdc26"
+    "wallpaper": "data:image/webp;base64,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",
+    "passcode": "0608",
+    "theme": "light"
   },
   "installedApps": [
-    "appstore",
+    {
+      "id": "settings",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "notes",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "photos",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
     {
       "id": "wechat",
-      "name": "微信",
       "installed": true,
       "visible": true,
       "dock": false,
@@ -24,676 +48,270 @@
       "icon": ""
     },
     {
-      "id": "douyin",
-      "name": "抖音",
+      "id": "kakao",
       "installed": true,
       "visible": true,
       "dock": false,
       "folder": "",
       "icon": ""
     },
-    "phone",
-    "messages",
-    "contacts",
-    "photos",
     {
-      "id": "camera",
-      "name": "相机",
+      "id": "twitter",
       "installed": true,
       "visible": true,
-      "dock": true,
+      "dock": false,
       "folder": "",
       "icon": ""
     },
-    "safari",
-    "notes",
-    "calendar",
-    "mail",
-    "clock",
-    "reminders",
-    "files",
-    "music",
-    "maps",
-    "weather",
-    "wallet",
-    "health",
-    "find",
-    "calculator",
-    "settings",
-    "qq",
-    "weibo",
-    "redbook",
-    "bilibili",
-    "alipay",
-    "taobao",
-    "netease",
-    "delivery",
-    "forum",
-    "whatsapp",
-    "instagram",
-    "tiktok",
-    "twitter",
-    "telegram",
-    "discord",
-    "youtube",
-    "line",
-    "snapchat",
-    "facebook",
-    "messenger",
-    "reddit",
-    "spotify",
-    "netflix",
-    "pinterest",
-    "threads",
-    "kakao"
+    {
+      "id": "tiktok",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "instagram",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "youtube",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    },
+    {
+      "id": "netease",
+      "installed": true,
+      "visible": true,
+      "dock": false,
+      "folder": "",
+      "icon": ""
+    }
   ],
   "contacts": [
     {
-      "id": "test-contact",
-      "name": "测试联系人",
+      "id": "yitai",
+      "name": "以太",
       "phone": "",
-      "bio": "这是一条测试内容。"
+      "avatar": "data:image/webp;base64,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",
+      "bio": ""
     }
   ],
   "chats": [
     {
-      "id": "test-chat-messages",
-      "app": "messages",
-      "title": "测试会话",
-      "participants": [
-        "owner",
-        "test-contact"
-      ],
-      "messages": [
-        {
-          "id": "test-message-messages",
-          "body": "这是一条测试消息。",
-          "senderId": "test-contact"
-        }
-      ]
-    },
-    {
-      "id": "test-chat-wechat",
+      "id": "wechat-yitai",
       "app": "wechat",
-      "title": "测试会话",
+      "title": "以太",
       "participants": [
         "owner",
-        "test-contact"
+        "yitai"
       ],
       "messages": [
         {
-          "id": "test-message-wechat",
-          "body": "这是一条测试消息。",
-          "senderId": "test-contact"
-        }
-      ]
-    },
-    {
-      "id": "test-chat-qq",
-      "app": "qq",
-      "title": "测试会话",
-      "participants": [
-        "owner",
-        "test-contact"
-      ],
-      "messages": [
-        {
-          "id": "test-message-qq",
-          "body": "这是一条测试消息。",
-          "senderId": "test-contact"
-        }
-      ]
-    },
-    {
-      "id": "test-chat-whatsapp",
-      "app": "whatsapp",
-      "title": "测试会话",
-      "participants": [
-        "owner",
-        "test-contact"
-      ],
-      "messages": [
-        {
-          "id": "test-message-whatsapp",
-          "body": "这是一条测试消息。",
-          "senderId": "test-contact"
-        }
-      ]
-    },
-    {
-      "id": "test-chat-telegram",
-      "app": "telegram",
-      "title": "测试会话",
-      "participants": [
-        "owner",
-        "test-contact"
-      ],
-      "messages": [
-        {
-          "id": "test-message-telegram",
-          "body": "这是一条测试消息。",
-          "senderId": "test-contact"
-        }
-      ]
-    },
-    {
-      "id": "test-chat-discord",
-      "app": "discord",
-      "title": "测试会话",
-      "participants": [
-        "owner",
-        "test-contact"
-      ],
-      "messages": [
-        {
-          "id": "test-message-discord",
-          "body": "这是一条测试消息。",
-          "senderId": "test-contact"
-        }
-      ]
-    },
-    {
-      "id": "test-chat-line",
-      "app": "line",
-      "title": "测试会话",
-      "participants": [
-        "owner",
-        "test-contact"
-      ],
-      "messages": [
-        {
-          "id": "test-message-line",
-          "body": "这是一条测试消息。",
-          "senderId": "test-contact"
-        }
-      ]
-    },
-    {
-      "id": "test-chat-messenger",
-      "app": "messenger",
-      "title": "测试会话",
-      "participants": [
-        "owner",
-        "test-contact"
-      ],
-      "messages": [
-        {
-          "id": "test-message-messenger",
-          "body": "这是一条测试消息。",
-          "senderId": "test-contact"
-        }
-      ]
-    },
-    {
-      "id": "test-chat-kakao",
-      "app": "kakao",
-      "title": "测试会话",
-      "participants": [
-        "owner",
-        "test-contact"
-      ],
-      "messages": [
-        {
-          "id": "test-message-kakao",
-          "body": "这是一条测试消息。",
-          "senderId": "test-contact"
+          "id": "owner-1",
+          "body": "以太，醒了吗？",
+          "senderId": "owner",
+          "time": "2026-12-16 06:20",
+          "avatar": "data:image/webp;base64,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"
         },
         {
-          "id": "test-reply-kakao",
-          "body": "这是一条测试回复。",
-          "senderId": "owner"
+          "id": "owner-2",
+          "body": "睡醒跟我说，看到其他消息先别着急。",
+          "senderId": "owner",
+          "time": "2026-12-16 06:20",
+          "avatar": "data:image/webp;base64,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"
+        },
+        {
+          "id": "yitai-1",
+          "body": "嗯？",
+          "senderId": "yitai",
+          "time": "2026-12-16 06:50",
+          "hidden": true
+        },
+        {
+          "id": "yitai-2",
+          "body": "？",
+          "senderId": "yitai",
+          "time": "2026-12-16 06:54",
+          "hidden": true
+        },
+        {
+          "id": "yitai-3",
+          "body": "这是啷个扒出来的",
+          "senderId": "yitai",
+          "time": "2026-12-16 06:56",
+          "hidden": true
         }
       ]
     }
   ],
-  "content": {
-    "phone": [
-      {
-        "id": "test-item-phone",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "contacts": [
-      {
-        "id": "test-item-contacts",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "photos": [
-      {
-        "id": "test-item-photos",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "camera": [
-      {
-        "id": "test-item-camera",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "safari": [
-      {
-        "id": "test-item-safari",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "notes": [
-      {
-        "id": "test-item-notes",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "calendar": [
-      {
-        "id": "test-item-calendar",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "mail": [
-      {
-        "id": "test-item-mail",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "clock": [
-      {
-        "id": "test-item-clock",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "reminders": [
-      {
-        "id": "test-item-reminders",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "files": [
-      {
-        "id": "test-item-files",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "music": [
-      {
-        "id": "test-item-music",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "maps": [
-      {
-        "id": "test-item-maps",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "weather": [
-      {
-        "id": "test-item-weather",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "wallet": [
-      {
-        "id": "test-item-wallet",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "health": [
-      {
-        "id": "test-item-health",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "find": [
-      {
-        "id": "test-item-find",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "calculator": [
-      {
-        "id": "test-item-calculator",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "settings": [
-      {
-        "id": "test-item-settings",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "weibo": [
-      {
-        "id": "test-item-weibo",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "redbook": [
-      {
-        "id": "test-item-redbook",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "douyin": [
-      {
-        "id": "test-item-douyin",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "bilibili": [
-      {
-        "id": "test-item-bilibili",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "alipay": [
-      {
-        "id": "test-item-alipay",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "taobao": [
-      {
-        "id": "test-item-taobao",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "netease": [
-      {
-        "id": "test-item-netease",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "delivery": [
-      {
-        "id": "test-item-delivery",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "forum": [
-      {
-        "id": "test-item-forum",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "instagram": [
-      {
-        "id": "test-item-instagram",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "tiktok": [
-      {
-        "id": "test-item-tiktok",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "twitter": [
-      {
-        "id": "test-item-twitter",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "youtube": [
-      {
-        "id": "test-item-youtube",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "snapchat": [
-      {
-        "id": "test-item-snapchat",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "facebook": [
-      {
-        "id": "test-item-facebook",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "reddit": [
-      {
-        "id": "test-item-reddit",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "spotify": [
-      {
-        "id": "test-item-spotify",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "netflix": [
-      {
-        "id": "test-item-netflix",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "pinterest": [
-      {
-        "id": "test-item-pinterest",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      }
-    ],
-    "threads": [
-      {
-        "id": "test-item-threads",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
-        "meta": {}
-      },
-      {
-        "id": "test-threads-message-1",
-        "title": "测试会话1",
-        "body": "这是一条测试消息。",
-        "sender": "测试联系人1",
-        "folder": "私信"
-      },
-      {
-        "id": "test-threads-activity-1",
-        "title": "测试动态1",
-        "body": "这是一条测试回复动态。",
-        "sender": "测试用户1",
-        "meta": {
-          "activityType": "reply"
-        }
-      },
-      {
-        "id": "test-threads-message-2",
-        "title": "测试会话2",
-        "body": "这是一条测试消息。",
-        "sender": "测试联系人2",
-        "folder": "私信"
-      },
-      {
-        "id": "test-threads-activity-2",
-        "title": "测试动态2",
-        "body": "这是一条测试回复动态。",
-        "sender": "测试用户2",
-        "meta": {
-          "activityType": "reply"
-        }
-      },
-      {
-        "id": "test-threads-message-3",
-        "title": "测试会话3",
-        "body": "这是一条测试消息。",
-        "sender": "测试联系人3",
-        "folder": "私信"
-      },
-      {
-        "id": "test-threads-activity-3",
-        "title": "测试动态3",
-        "body": "这是一条测试回复动态。",
-        "sender": "测试用户3",
-        "meta": {
-          "activityType": "reply"
-        }
-      }
-    ],
-    "appstore": [
-      {
-        "id": "test-appstore",
-        "title": "测试内容",
-        "body": "这是一条测试内容。"
-      }
-    ]
-  },
+  "content": {},
   "variables": {},
-  "events": [],
-  "tests": []
+  "events": [
+    {
+      "id": "start-wait-yitai",
+      "label": "等待以太醒来",
+      "type": "start",
+      "event": "start",
+      "target": "",
+      "actions": [],
+      "next": [
+        "delay-yitai-30m"
+      ],
+      "once": true
+    },
+    {
+      "id": "delay-yitai-30m",
+      "label": "半小时后以太回复",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "delayMs": 30000,
+      "actions": [
+        {
+          "type": "time",
+          "key": "",
+          "value": "06:50"
+        },
+        {
+          "type": "unlock",
+          "key": "yitai-1",
+          "value": true
+        }
+      ],
+      "next": [
+        "delay-yitai-4m"
+      ],
+      "once": true
+    },
+    {
+      "id": "delay-yitai-4m",
+      "label": "几分钟后以太追问",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "delayMs": 4000,
+      "actions": [
+        {
+          "type": "time",
+          "key": "",
+          "value": "06:54"
+        },
+        {
+          "type": "unlock",
+          "key": "yitai-2",
+          "value": true
+        }
+      ],
+      "next": [
+        "delay-yitai-2m"
+      ],
+      "once": true
+    },
+    {
+      "id": "delay-yitai-2m",
+      "label": "以太继续追问",
+      "type": "delay",
+      "event": "",
+      "target": "",
+      "delayMs": 2000,
+      "actions": [
+        {
+          "type": "time",
+          "key": "",
+          "value": "06:56"
+        },
+        {
+          "type": "unlock",
+          "key": "yitai-3",
+          "value": true
+        }
+      ],
+      "next": [],
+      "once": true
+    },
+    {
+      "id": "reply-yitai-choice",
+      "label": "读完以太的消息，准备回复",
+      "type": "choice",
+      "event": "read",
+      "target": "yitai-3",
+      "actions": [],
+      "next": [
+        "reply-yitai"
+      ],
+      "once": true
+    },
+    {
+      "id": "reply-yitai",
+      "label": "回复以太",
+      "type": "event",
+      "event": "choose",
+      "target": "reply-yitai",
+      "actions": [
+        {
+          "type": "call",
+          "key": "manager-call-record",
+          "value": "经纪人"
+        }
+      ],
+      "next": [],
+      "once": true
+    },
+    {
+      "id": "manager-call-ended",
+      "label": "接听经纪人来电后结束通话",
+      "type": "ending",
+      "event": "callEnded",
+      "target": "manager-call-record",
+      "actions": [],
+      "next": [],
+      "once": true
+    }
+  ],
+  "tests": [
+    {
+      "name": "完整时间线并接听经纪人来电",
+      "steps": [
+        {
+          "advanceMs": 30000
+        },
+        {
+          "advanceMs": 4000
+        },
+        {
+          "advanceMs": 2000
+        },
+        {
+          "event": "read",
+          "target": "yitai-3"
+        },
+        {
+          "choose": "reply-yitai"
+        },
+        {
+          "event": "callAnswered",
+          "target": "manager-call-record"
+        },
+        {
+          "event": "callEnded",
+          "target": "manager-call-record"
+        }
+      ],
+      "ending": "接听经纪人来电后结束通话",
+      "expectUnlocked": [
+        "yitai-1",
+        "yitai-2",
+        "yitai-3"
+      ]
+    }
+  ]
 }
