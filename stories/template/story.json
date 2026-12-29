@@ -3,7 +3,7 @@
   "id": "ui-test-phone-v2",
   "title": "以太 · 12月16日",
   "description": "12月16日清晨，我联系以太。半小时后，以太回复；几分钟后连续追问。我准备回复时，经纪人突然来电，可以选择接听或拒接。",
-  "revision": 4,
+  "revision": 5,
   "phone": {
     "owner": "我",
     "date": "2026-12-16",
@@ -113,6 +113,13 @@
       "phone": "",
       "avatar": "data:image/webp;base64,UklGRlgKAABXRUJQVlA4IEwKAACQUwCdASrwAPAAPulmp06pKqQmLtYrGVAdCWVuPH4T0aY77V6XCacfqo/GI51js7j6gVjsfMmggfj9C/WS4Nv/DWPd3VCDkLl6De1LILnNLme3E7d+JY/xDw7U31hhrAwzFOAyaYQnfTik2oXSZT4QH7TPDxOpIWxTZ8sBQwj6Xl1gGM77R32p61hYiHEJ/5ffYa50XHxYlSaLt6eJ/Lysa4ZnvsKGnfpkachsIYd/u9xVmohlw/rxW5EbdkXUcS4hQ4+D92MyY8bsFA+ZOnlsiRZKDL63+9G63P+R1rZpVi3wPfloCrdVX30XSigrtiNRvInAZJ1k7ompfSEMLlCxsncaStttKffBN7x/6ihsLRB3itq5E0am/WeoY2+jiP30BQ+jxVHI3zDmvx4UDK5bwJTUiwPaufnW1N7rcqUTiZE/rseIM+rRSwPfel6ibty9rdfv1ouLVKqtv2kkHpVqiyaqkgsGQb4QtqcbgPgtpgd/72yxQV/BSLCZBqm+dMeLFtzZx+mcgSKyD3ieyfIykDxGiUn+S9/t8gmOkiEsM+KvqV4BJGbZloo2MrIvVLNSaY4j2k7PPFVncYVhtZYcQI98wbaB7R6ArRyJ5sROnsin80xjCvr9Wk8PFi5E27fD8U6juvvh6MBgi8Y5dU2MDT7CT2RzLlgdP7GWSvtFxPb22qZcN1Vbcs+W3O+4RJIPya8ozG7s1lZ0Qw2sW/Xu9BaPoNRwjli4wLRuEXWkTY1gB+2+thnZpypFl8aPH5vII+Q5VbPDl9NifWDQBLa3+r1W6OuLVgEL9dso/hPMs5TeFRi9mnk+qbB05Qm9zrLtxHb4+ORDgkjFRyjDbOiOPQ1oPanrqyp7HTLN4oSom7VB1nKpYGzkTMa0i42SFNfrnPJNgAD+9xwAB5t2jtYjjx+Ikz7WtQ9cvz7w29LLiLLI0hZcAAKCPxlEBTIwc2JurfBVG8awre+Pd06Jvy4VRtENmR13cyYqCM84EqS6WNOzPueqHZPocKJeudrGrMUUTekco+uuBSaOKilEgxTWBGv0uxOPv9Hb/05foinM2G1mB6f4Npeo4/AjBb+G0a5gPF+VofNUJfxEI9IGBG/A/q71T68h6FymQQhMJtjaPRy0/Ez06jdbbRRCnm0s0DC8LEnvs+UemktHsUDJgJf5cWvHs4nDvzqra5s628AYeibSSmdwMFPHGfRqG7V+/6d73AFU2ACLRFU9uMclKJ6LXHUs7Wr0phJN8uk4yLqTbZnQP8OLXitsfZ68fuv4eOXwAnOS0z/jTDjCNrIIExHLbzDp4Gac8skSzqzqO10tVSaCwwe7WXgy2v901UGwMj9SR2uJZZLhnNU8SIiPywXEdboa4RMO/gSx2uHavErLs+M2bj1aHpcFeduPHYrEWP3hQ7fAcnD+wsMDlZZoByOPGqAfwnYNteIRI7/wHZvIiMMNXbPnhYYCi4GmFI3oIJ8yEmF5cQ+xcqVTk/LpRK9JLiH1J8FdhLcNTncGueVhITy5idFL/HkIms2SVQnWjB0D/bIzfWcmoNzxYa3Z/q8/e8uUxKWuSzIih6ej/YFGAqbttuz1PxrCDjU4dXlY/2YO4OI4byy1G86XVBRkJ906OqWiwoWzavg2ysVEfRpbnlij3CTKOlnYsfGT4ojFck16EoSY8FpMr65LHOPHa+ppRbi28IfP2ApenYrW9fVAz2mOaOLaPBIQ+jAzxAOb5hnBnzBWEXl4SNwkl1sRHJeFeyKkQWPxluYMS3Wma+ZBd4dG1isI7US7okdxiVlyanm4py0Ah1IUPPqRDWdGdq1tKi/GkW3gh8EDYBatm6NCumA4pAmq8+sfgMo3MnV+kuztK3bBD82OzX4jDDVKPqY1FKYZJVNg/NjnxQCHGf7gROkmLQ9DeW6bgdg88YVtqY1pRYur6AT4Z06f8o2P2giF7avIR1dSzQCTlmo0RzZvSjQtuy/4xZTCFp+8DyhsC2uIuX+r1FzFzqkD1hhkN9qetdnpuWjOLOrWAEcl8YHFUS1ODEOr1qPRyT0UuJrDALgW8V1+KLoAnC5L7hWApKNAwEmYR9w0wQ2K0x48MKVCa18C9JkTRc5CANcNmqX4CN4ceggh5vVVI1zFwt4Kj1eaUzdIqXrRH0NdfEocrjgLphxyYWXC/1RggTZtqPdVgWqPYT6/Wxmd8OlbOLRHTg/V3xAVhWl55pbP6P2Sj7HcgoOKFDXqPJo6m0s8AmwETRB7ZwMhcVmdZtZY7qNhR7kLGtGMKrTQRjDJ5SI/71fY+O/ZFw2Wf+jFzpLIO2SaX0y7KQPw+rc/1r85gd0PNJP2NDJl0Jjf1DQg0JSbg08Fe+lekQ3W0XRFU9qJHASb/2e59HaXTDG+0ds4uaqEhElffAaEOpehP+RORSEYhTEQ0JuZhqqyrvZwpIbbMiMNx7qRzDdds7lOD4jyAjcJX8WS2ryKGi9IjuMBbPi6etia4ZtB9+IN03bf5qSmEvixH2U3RDK7hm2si28Vjjy9Zm/r3VDx/FOkHEWRKZ/8CDoGg00Wh7vXvb886d6ZCrSjk2E+v+zvRGnWj4qGt4J1xNL3RKhMuV/Wb8H0XMVzjhtcRVNe0AeSZ/LKuLUnI0D+Bj5ZKyVAIsjs+yb8yPoN82Ys7lgLDK3BtKS3sP/qRxY3gViJSokCQv0yp+UgRiXh5j8uBqQ7JFUmqGUW7Fq8kXLGyHwJMHsVPbJaAOubmbqrcnEVKXaRgkcKsVHx94xRCoF4avYw5yMl1d09i6RdCmW+PoAZjbp1zxWVlMQQ27OKj/xzk3pxdHhIjcxekM6F9jeyvvZlICUZRM6iwqZJAkco8josWCJ5OO3TA2+AW8qvOcTJKqkgWLWWyj+oeZo5m7fs3G98BCswF8DwmCB/nOYqr8p5AKvKERqmRNQtsGJgLn3hWeuE3dhVOmBWgi82ZyCbCCwt4rjJxCSP8n/NUIrUo3+XplCbhIN/54CO1+fySPr+LshljsXvXnGjk6oLxvmuMaUId8nYV08D1JnALd/kLwwOhCFmRBMZNXuRzrKxSIk4y7Ah6avEVWHfjZ2gEnbWBSRO3+Svmzk/etFZEOkPOT6Fbk9tCJP0efEdb8f8SaXvyIzKDkjH29uiyAt7LPWpgKIrClwvVROKFrOknCvHmO4zKYe4hRoYaU/xUQSh5/59iyyd6Xf5cpw+QHdfX95VP76o4mjI93Uwa1Q771fuGfXxrauEFE7j+QyJ+8lac5eqAvzxQX9fr+6vaqViGmspwQzSmsgnFlPBNZG7f1sDLtJItdP1hSFi5P+o/9WEvgToqwB1rF2rvuv9HyEGqPu3sId9LIj0de9ZkR5b2keqyqiF7uUZCWhH6Wv4sS/L2nLS9FopkzFl4BwhM2Pnyb3FjXlGrsVA1VR+lahyYSDGV3HJW0WB7SbEYfgZbPp0HH+Aw40yLbwYNWZ8BBlEwbfyT9iO9vUiqiBXOb9L+vgN1Z/Ns1XhpgbUtoi/oBiNDzpX6jNVOZh5bUAAAA==",
       "bio": ""
+    },
+    {
+      "id": "manager",
+      "name": "经纪人",
+      "phone": "",
+      "avatar": "",
+      "bio": ""
     }
   ],
   "chats": [
@@ -159,6 +166,27 @@
           "senderId": "yitai",
           "time": "2026-12-16 06:56",
           "hidden": true
+        }
+      ]
+    },
+    {
+      "id": "kakao-manager",
+      "app": "kakao",
+      "title": "经纪人",
+      "participants": [
+        "owner",
+        "manager"
+      ],
+      "messages": [
+        {
+          "id": "manager-kakao-1",
+          "body": "你们疯了吗？",
+          "senderId": "manager",
+          "time": "2026-12-16 06:56",
+          "avatar": "",
+          "kind": "text",
+          "hidden": true,
+          "unlock": "manager-kakao-1"
         }
       ]
     }
@@ -243,6 +271,11 @@
           "type": "unlock",
           "key": "yitai-3",
           "value": true
+        },
+        {
+          "type": "notification",
+          "key": "kakao-manager",
+          "value": "经纪人：你们疯了吗？"
         }
       ],
       "next": [],
