@@ -21,7 +21,8 @@
       "visible": true,
       "dock": false,
       "folder": "",
-      "icon": ""
+      "icon": "",
+      "name": "Settings"
     },
     {
       "id": "notes",
@@ -29,7 +30,8 @@
       "visible": true,
       "dock": false,
       "folder": "",
-      "icon": ""
+      "icon": "",
+      "name": "Notes"
     },
     {
       "id": "photos",
@@ -37,7 +39,8 @@
       "visible": true,
       "dock": false,
       "folder": "",
-      "icon": ""
+      "icon": "",
+      "name": "Photos"
     },
     {
       "id": "wechat",
@@ -45,7 +48,8 @@
       "visible": true,
       "dock": false,
       "folder": "",
-      "icon": ""
+      "icon": "",
+      "name": "WeChat"
     },
     {
       "id": "kakao",
@@ -53,7 +57,8 @@
       "visible": true,
       "dock": false,
       "folder": "",
-      "icon": ""
+      "icon": "",
+      "name": "KakaoTalk"
     },
     {
       "id": "twitter",
@@ -61,7 +66,8 @@
       "visible": true,
       "dock": false,
       "folder": "",
-      "icon": ""
+      "icon": "",
+      "name": "X"
     },
     {
       "id": "tiktok",
@@ -69,7 +75,8 @@
       "visible": true,
       "dock": false,
       "folder": "",
-      "icon": ""
+      "icon": "",
+      "name": "TikTok"
     },
     {
       "id": "instagram",
@@ -77,7 +84,8 @@
       "visible": true,
       "dock": false,
       "folder": "",
-      "icon": ""
+      "icon": "",
+      "name": "Instagram"
     },
     {
       "id": "youtube",
@@ -85,7 +93,8 @@
       "visible": true,
       "dock": false,
       "folder": "",
-      "icon": ""
+      "icon": "",
+      "name": "YouTube"
     },
     {
       "id": "netease",
@@ -93,7 +102,8 @@
       "visible": true,
       "dock": false,
       "folder": "",
-      "icon": ""
+      "icon": "",
+      "name": "NetEase Music"
     }
   ],
   "contacts": [
