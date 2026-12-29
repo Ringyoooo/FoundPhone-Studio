@@ -276,6 +276,11 @@
           "type": "notification",
           "key": "kakao-manager",
           "value": "经纪人：你们疯了吗？"
+        },
+        {
+          "type": "unlock",
+          "key": "manager-kakao-1",
+          "value": true
         }
       ],
       "next": [],
