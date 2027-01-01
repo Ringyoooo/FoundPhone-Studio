@@ -166,7 +166,7 @@ export function WeChatSkin(p: SkinProps) {
   const conversations = [
     ...new Set(
       p.items
-        .filter((i) => !["朋友圈", "我"].includes(i.folder))
+        .filter((i) => !["朋友圈", "我", "联系人"].includes(i.folder))
         .map((i) => i.title),
     ),
   ];
