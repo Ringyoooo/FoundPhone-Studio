@@ -549,6 +549,15 @@ export function HomeLauncher(p: Props) {
               小组件
             </button>
             <button onClick={() => setSheet("layout")}>布局</button>
+            {p.work.id === "ui-test-phone-v2" && (
+              <button
+                aria-label="打开App资源库"
+                onClick={() => setSheet("library")}
+              >
+                <Download size={16} />
+                App资源库
+              </button>
+            )}
             <button onClick={() => setEditing(false)}>完成</button>
           </>
         ) : null}
