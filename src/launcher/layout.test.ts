@@ -117,3 +117,57 @@ it("migrates preview folders once while preserving custom folders and widgets", 
     validateLayout(migrated, w).apps.find((a) => a.id === "wechat")!.folder,
   ).toBe("作者新建文件夹");
 });
+
+it("keeps the App Store in the library but hides its icon on the curated phone", () => {
+  const w = work();
+  w.id = "ui-test-phone-v2";
+  const expectedApps = [
+    "settings",
+    "notes",
+    "photos",
+    "wechat",
+    "kakao",
+    "twitter",
+    "tiktok",
+    "instagram",
+    "youtube",
+    "netease",
+  ];
+  const expected = new Set(expectedApps);
+  for (const app of w.apps) {
+    app.installed = expected.has(app.id);
+    app.visible = expected.has(app.id);
+    app.dock = false;
+    app.folder = "";
+  }
+
+  const layout = defaultLayout(w);
+  expect(
+    homeEntries(layout).map((entry) => entry.key).sort(),
+  ).toEqual([...expectedApps].sort());
+  expect(layout.apps.find((app) => app.id === "appstore")).toMatchObject({
+    installed: true,
+    visible: false,
+    dock: false,
+    folder: "",
+  });
+
+  // Migrate an existing saved layout from the previous preview revision.
+  const saved = structuredClone(layout);
+  saved.previewLayoutRevision = 1;
+  saved.apps.find((app) => app.id === "appstore")!.visible = true;
+  const migrated = validateLayout(saved, w);
+  expect(migrated.previewLayoutRevision).toBe(2);
+  expect(
+    homeEntries(migrated).map((entry) => entry.key).sort(),
+  ).toEqual([...expectedApps].sort());
+  expect(migrated.apps.find((app) => app.id === "appstore")!.installed).toBe(
+    true,
+  );
+
+  // Other works retain the original visible App Store behavior.
+  const regular = defaultLayout(work());
+  expect(homeEntries(regular).some((entry) => entry.key === "appstore")).toBe(
+    true,
+  );
+});
