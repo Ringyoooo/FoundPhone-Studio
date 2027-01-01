@@ -3,7 +3,7 @@
   "id": "ui-test-phone-v2",
   "title": "二号酒馆",
   "description": "12月16日清晨，AIR与以太的微信对话。",
-  "revision": 7,
+  "revision": 8,
   "phone": {
     "owner": "AIR",
     "date": "2026-12-16",
@@ -241,6 +241,82 @@
         "yeshifu"
       ],
       "messages": []
+    },
+    {
+      "id": "wechat-contact-chuanjunge",
+      "title": "传君哥",
+      "app": "wechat",
+      "participants": [
+        "owner",
+        "chuanjunge"
+      ],
+      "messages": [
+        {
+          "id": "contact-card-chuanjunge",
+          "body": "微信联系人",
+          "senderId": "chuanjunge",
+          "time": "2026-12-16 06:20",
+          "folder": "联系人",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "wechat-contact-yezi",
+      "title": "野子",
+      "app": "wechat",
+      "participants": [
+        "owner",
+        "yezi"
+      ],
+      "messages": [
+        {
+          "id": "contact-card-yezi",
+          "body": "微信联系人",
+          "senderId": "yezi",
+          "time": "2026-12-16 06:20",
+          "folder": "联系人",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "wechat-contact-xiaokunge",
+      "title": "啸坤哥",
+      "app": "wechat",
+      "participants": [
+        "owner",
+        "xiaokunge"
+      ],
+      "messages": [
+        {
+          "id": "contact-card-xiaokunge",
+          "body": "微信联系人",
+          "senderId": "xiaokunge",
+          "time": "2026-12-16 06:20",
+          "folder": "联系人",
+          "read": true
+        }
+      ]
+    },
+    {
+      "id": "wechat-contact-yeshifu",
+      "title": "叶师傅",
+      "app": "wechat",
+      "participants": [
+        "owner",
+        "yeshifu"
+      ],
+      "messages": [
+        {
+          "id": "contact-card-yeshifu",
+          "body": "微信联系人",
+          "senderId": "yeshifu",
+          "time": "2026-12-16 06:20",
+          "folder": "联系人",
+          "read": true
+        }
+      ]
     }
   ],
   "content": {},
